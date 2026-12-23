@@ -1,0 +1,6 @@
+{
+  "name": "Food Circle",
+  "description": "Every Surplus Meal Deserves a Destination. AI-powered surplus food donation, event rescue, NGO matching, and volunteer coordination ecosystem for India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
